@@ -1,0 +1,149 @@
+* {
+    font-family: 'Poppins', sans-serif;
+}
+
+.header-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    background-color: rgb(58, 58, 58);
+    padding: 5px;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    margin-top: 0px;
+    position: fixed;
+    z-index: 100;
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-left: 20px;
+
+}
+
+.navbar-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 18px;
+    font-weight: 500;
+    text-align: center;
+    margin: 2px;
+    position: relative;
+    z-index: 10;
+    font-size: 20px;
+}
+
+a{
+    color: white;
+    text-decoration: none;
+}
+
+.get-started {
+    border-radius: 10px;
+    padding: 12px;
+    border-style: none;
+    background-color: orange;
+    color: white;
+    letter-spacing: 1px;
+    margin-right: 35px;
+}
+
+#menu-toggle {
+    display: none;
+}
+
+.hamburger {
+    display: none;
+    font-size: 30px;
+    color: white;
+    cursor: pointer;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-container img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.logo-container h2 {
+    color: white;
+    font-size: 28px;
+}
+
+.logo-container span {
+    color: orange;
+}
+
+h4 {
+    color: white;
+    font-weight: bold;
+    margin-left: 0%;
+    font-style: italic;
+    font-size: 22px;
+    text-align: left;
+}
+
+
+@media (max-width: 996px) {
+
+    .header-container {
+        width: 100%;
+    }
+
+    .hamburger {
+        display: block;
+        order: 2;
+        padding: 20px;
+    }
+
+    .navbar-container {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: rgb(17, 58, 17);
+        padding: 20px;
+        gap: 20px;
+    }
+
+    #menu-toggle:checked ~ .navbar-container {
+        display: flex;
+    }
+}
+
+@media (max-width: 536px) {
+
+    .logo {
+        width: 75px;
+        margin-left: 5px;
+    }
+
+    .hamburger {
+        font-size: 25px;
+        padding: 20px;
+    }
+
+    .get-started {
+        padding: 8px;
+        margin-right: 5px;
+        font-size: 12px;
+    }
+}

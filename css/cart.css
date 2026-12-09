@@ -1,0 +1,393 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: black;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+.section-container {
+    min-height: 100vh;
+    padding: 140px 6% 70px;
+    text-align: center;
+    background: black;
+}
+
+#userValue {
+    width: 280px;
+    padding: 14px 18px;
+    border: 2px solid #e6c8a8;
+    border-radius: 30px;
+    outline: none;
+    font-size: 15px;
+    background: white;
+    color: #39271f;
+    transition: 0.3s ease;
+}
+
+#userValue:focus {
+    border-color: #e58b27;
+    box-shadow: 0 0 10px rgba(229, 139, 39, 0.25);
+}
+
+.section-container > button {
+    padding: 14px 24px;
+    margin: 8px;
+    border: none;
+    border-radius: 30px;
+    background: #c96d22;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.section-container > button:hover {
+    background: #8f4315;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(143, 67, 21, 0.25);
+}
+
+.section-container select {
+    padding: 14px 16px;
+    margin: 8px;
+    border: 2px solid #e6c8a8;
+    border-radius: 25px;
+    outline: none;
+    background: white;
+    color: #593b2b;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.section-container select:focus {
+    border-color: #e58b27;
+}
+
+.section-container select:hover {
+    border-color: #c96d22;
+}
+
+.items {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 55px;
+}
+
+.card {
+    width: 290px;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(75, 45, 25, 0.10);
+    overflow: hidden;
+    transition: all 0.35s ease;
+    border: 1px solid #f1e3d5;
+    text-align: left;
+    animation: fadeIn 0.6s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 14px 30px rgba(75, 45, 25, 0.18);
+    border-color: #e8a45e;
+}
+
+.card h3 {
+    font-size: 20px;
+    color: #713b20;
+    margin-bottom: 15px;
+    text-align: center;
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.recipe-img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 13px;
+    margin-bottom: 18px;
+    transition: transform 0.4s ease;
+}
+
+.card:hover .recipe-img {
+    transform: scale(1.04);
+}
+
+.card p {
+    font-size: 14px;
+    color: #725d50;
+    margin: 12px 0;
+    padding: 9px 12px;
+    background: #fff7ed;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.btn-container {
+    padding: 8px;
+    background-color: rgb(229, 63, 3);
+    border-radius: 5px;
+    border-style: none;
+    color: white;
+    margin: 5px;
+}
+
+.card-1 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 20px;
+}
+
+.footer-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    background: rgb(44, 43, 43);
+    padding: 60px 6% 45px;
+    gap: 40px;
+}
+
+.footer1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.quick-links {
+    color: #fff;
+    text-align: center;
+    font-size: 23px;
+    margin-bottom: 22px;
+    position: relative;
+}
+
+.quick-links::after {
+    content: "";
+    display: block;
+    width: 45px;
+    height: 3px;
+    background: #e58b27;
+    margin: 10px auto 0;
+    border-radius: 5px;
+}
+
+.span-ele {
+    color: #f4a340;
+}
+
+.para1 {
+    text-align: center;
+    font-weight: normal;
+    font-size: 15px;
+    line-height: 28px;
+    color: #c6b7ad;
+}
+
+.para6 {
+    display: block;
+    text-align: center;
+    font-weight: normal;
+    line-height: 24px;
+    font-size: 15px;
+    color: #c6b7ad;
+    text-decoration: none;
+    margin: 12px 0;
+    transition: 0.3s ease;
+}
+
+.para6:hover {
+    color: #f4a340;
+    transform: translateX(4px);
+}
+
+.social {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.para7 {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(245, 245, 245, 0.12);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #493328;
+    padding: 8px;
+    margin: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.para7:hover {
+    background: #c96d22;
+    transform: translateY(-5px);
+}
+
+.para8 {
+    text-align: center;
+    color: #c6b7ad;
+    background: rgb(44, 43, 43);
+    padding: 22px;
+    font-size: 14px;
+}
+
+body > footer > hr {
+    border: none;
+    height: 1px;
+    background: #574136;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media screen and (max-width: 992px) {
+
+    .section-container {
+        padding: 130px 4% 60px;
+    }
+
+    .items {
+        gap: 22px;
+    }
+
+    .card {
+        width: 270px;
+    }
+
+    .footer-container {
+        gap: 35px;
+        padding: 45px 4%;
+    }
+}
+
+@media screen and (max-width: 600px) {
+
+    .section-container {
+        padding: 110px 15px 45px;
+    }
+
+    #userValue {
+        width: 100%;
+        max-width: 350px;
+        margin-bottom: 10px;
+    }
+
+    .section-container > button {
+        padding: 12px 18px;
+        font-size: 13px;
+    }
+
+    .section-container select {
+        width: 100%;
+        max-width: 350px;
+        margin: 8px auto;
+        display: block;
+    }
+
+    .items {
+        gap: 22px;
+        margin-top: 35px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .recipe-img {
+        height: 210px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 35px;
+        padding: 45px 20px;
+    }
+
+    .footer1,
+    .links {
+        width: 100%;
+    }
+
+    .quick-links {
+        font-size: 21px;
+    }
+
+    .para1 {
+        font-size: 14px;
+        line-height: 25px;
+    }
+
+    .para6 {
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width: 380px) {
+
+    .section-container {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .card {
+        padding: 15px;
+    }
+
+    .card h3 {
+        font-size: 18px;
+    }
+
+    .recipe-img {
+        height: 175px;
+    }
+
+    .section-container > button {
+        font-size: 12px;
+        padding: 11px 15px;
+    }
+}
